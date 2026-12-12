@@ -1,0 +1,5 @@
+numpy
+pandas
+scipy
+arch>=7
+joblib

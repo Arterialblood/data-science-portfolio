@@ -1,0 +1,156 @@
+{
+  "run_id": "20261212-104533_fixed_tuned",
+  "runtime_seconds": 18.0,
+  "settings": {
+    "dataset": "futures",
+    "start": null,
+    "end": null,
+    "symbols": null,
+    "cutoffs": [
+      "2019-01-01",
+      "2021-01-01"
+    ],
+    "split_policy": "fixed",
+    "refit_every": 252,
+    "window": 1000,
+    "models": [
+      "RW",
+      "EWMA",
+      "EWMA-RV",
+      "ARCH",
+      "GARCH",
+      "GJR-GARCH",
+      "EGARCH",
+      "HAR",
+      "HARQ",
+      "logHAR",
+      "logHAR-MJ",
+      "logSHAR",
+      "MEM",
+      "AMEM"
+    ],
+    "ewma_lambda": 0.94,
+    "arch_p": 5,
+    "garch_dist": "normal",
+    "har_pooling": "pooled",
+    "har_lags": [
+      5,
+      22
+    ],
+    "min_train": 400,
+    "tune": true,
+    "tune_years": 2,
+    "benchmark": "logHAR",
+    "dm_lags": null,
+    "mcs_size": 0.1,
+    "mcs_reps": 2000,
+    "mcs_block": 10,
+    "seed": 0,
+    "n_jobs": 2,
+    "quick": false
+  },
+  "hyperparameters": {
+    "2019-01-01": {
+      "RW": {},
+      "EWMA-RV": {},
+      "EWMA": {
+        "lambda": 0.94
+      },
+      "ARCH": {
+        "p": 22,
+        "dist": "normal"
+      },
+      "GARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "t"
+      },
+      "GJR-GARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "t"
+      },
+      "EGARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "t"
+      },
+      "MEM": {
+        "p": 1,
+        "q": 2
+      },
+      "AMEM": {
+        "p": 1,
+        "q": 2
+      },
+      "HAR": {
+        "pooling": "pooled",
+        "estimator": "wls"
+      },
+      "HARQ": {
+        "pooling": "pooled",
+        "estimator": "ols"
+      },
+      "logHAR": {
+        "pooling": "per_asset"
+      },
+      "logHAR-MJ": {
+        "pooling": "per_asset"
+      },
+      "logSHAR": {
+        "pooling": "per_asset"
+      }
+    },
+    "2021-01-01": {
+      "RW": {},
+      "EWMA-RV": {},
+      "EWMA": {
+        "lambda": 0.9
+      },
+      "ARCH": {
+        "p": 10,
+        "dist": "normal"
+      },
+      "GARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "normal"
+      },
+      "GJR-GARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "normal"
+      },
+      "EGARCH": {
+        "p": 1,
+        "q": 2,
+        "dist": "t"
+      },
+      "MEM": {
+        "p": 2,
+        "q": 2
+      },
+      "AMEM": {
+        "p": 2,
+        "q": 2
+      },
+      "HAR": {
+        "pooling": "per_asset",
+        "estimator": "wls"
+      },
+      "HARQ": {
+        "pooling": "pooled",
+        "estimator": "wls"
+      },
+      "logHAR": {
+        "pooling": "per_asset"
+      },
+      "logHAR-MJ": {
+        "pooling": "per_asset"
+      },
+      "logSHAR": {
+        "pooling": "per_asset"
+      }
+    }
+  }
+}
