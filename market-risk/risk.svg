@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780">
+<rect width="900" height="780" fill="#f7fafb"/>
+<text x="35" y="36" font-family="Arial,sans-serif" font-size="22" fill="#102943">01    Vega per volatility point  /  three-month up-and-out call</text>
+<text x="90" y="64" font-family="Arial,sans-serif" font-size="16" fill="#007973">Maturity only</text>
+<text x="275" y="64" font-family="Arial,sans-serif" font-size="16" fill="#bf492a">Continuous</text>
+<text x="35" y="86.0" font-family="Arial,sans-serif" font-size="14" fill="#102943">0.1</text>
+<rect x="90" y="81.0" width="680" height="12" fill="#dfe8ec"/>
+<text x="35" y="118" font-family="Arial,sans-serif" font-size="14" fill="#102943">0</text>
+<rect x="90" y="113" width="680" height="12" fill="#dfe8ec"/>
+<text x="35" y="150.0" font-family="Arial,sans-serif" font-size="14" fill="#102943">-0.1</text>
+<rect x="90" y="145.0" width="680" height="12" fill="#dfe8ec"/>
+<text x="35" y="182.0" font-family="Arial,sans-serif" font-size="14" fill="#102943">-0.2</text>
+<rect x="90" y="177.0" width="680" height="12" fill="#dfe8ec"/>
+<text x="35" y="214.0" font-family="Arial,sans-serif" font-size="14" fill="#102943">-0.3</text>
+<rect x="90" y="209.0" width="680" height="12" fill="#dfe8ec"/>
+<polyline points="90,98.43 110,95.67 130,92.77 150,89.83 170,86.97 190,84.32 210,82.04 230,80.30 250,79.26 270,79.08 290,79.90 310,81.84 330,84.97 350,89.33 370,94.92 390,101.66 410,109.45 430,118.13 450,127.48 470,137.26 490,147.20 510,157.01 530,166.40 550,175.08 570,182.78 590,189.27 610,194.36 630,197.89 650,199.77 670,199.96 690,198.48 710,195.40 730,190.82 750,184.91 770,177.86" fill="none" stroke="#007973" stroke-width="3"/>
+<polyline points="90,99.25 110,96.84 130,94.42 150,92.10 170,90.05 190,88.42 210,87.41 230,87.20 250,87.98 270,89.92 290,93.14 310,97.76 330,103.80 350,111.24 370,119.98 390,129.86 410,140.65 430,152.04 450,163.67 470,175.15 490,186.05 510,195.95 530,204.43 550,211.10 570,215.65 590,217.81 610,217.40 630,214.34 650,208.63 670,200.37 690,189.75 710,177.06 730,162.62 750,146.84 770,130.15" fill="none" stroke="#bf492a" stroke-width="3"/>
+<text x="82" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">85</text>
+<text x="182" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">90</text>
+<text x="282" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">95</text>
+<text x="382" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">100</text>
+<text x="482" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">105</text>
+<text x="582" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">110</text>
+<text x="682" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">115</text>
+<text x="762" y="250" font-family="Arial,sans-serif" font-size="14" fill="#102943">119</text>
+<text x="805" y="250" font-family="Arial,sans-serif" font-size="16" fill="#102943">Spot</text>
+<text x="35" y="298" font-family="Arial,sans-serif" font-size="22" fill="#102943">02    Hedged bond P&amp;L  /  EUR, full repricing</text>
+<text x="35" y="333" font-family="Arial,sans-serif" font-size="16" fill="#102943">Parallel up  (+50/+50 bp)</text>
+<rect x="530" y="321" width="3.1705936866732674" height="12" fill="#007973"/>
+<text x="775" y="333" font-family="Arial,sans-serif" font-size="16" fill="#102943">+761</text>
+<text x="35" y="363" font-family="Arial,sans-serif" font-size="16" fill="#102943">Parallel down  (-50/-50 bp)</text>
+<rect x="530" y="351" width="3.326061479748872" height="12" fill="#007973"/>
+<text x="775" y="363" font-family="Arial,sans-serif" font-size="16" fill="#102943">+798</text>
+<text x="35" y="393" font-family="Arial,sans-serif" font-size="16" fill="#102943">Bear steepener  (+20/+80 bp)</text>
+<rect x="327.8043346254287" y="381" width="202.19566537457132" height="12" fill="#bf492a"/>
+<text x="775" y="393" font-family="Arial,sans-serif" font-size="16" fill="#102943">-48,527</text>
+<text x="35" y="423" font-family="Arial,sans-serif" font-size="16" fill="#102943">Bear flattener  (+80/+20 bp)</text>
+<rect x="530" y="411" width="210.71254065007275" height="12" fill="#007973"/>
+<text x="775" y="423" font-family="Arial,sans-serif" font-size="16" fill="#102943">+50,571</text>
+<text x="35" y="453" font-family="Arial,sans-serif" font-size="16" fill="#102943">Bull steepener  (-80/-20 bp)</text>
+<rect x="314.1452037317572" y="441" width="215.85479626824278" height="12" fill="#bf492a"/>
+<text x="775" y="453" font-family="Arial,sans-serif" font-size="16" fill="#102943">-51,805</text>
+<text x="35" y="483" font-family="Arial,sans-serif" font-size="16" fill="#102943">Bull flattener  (-20/-80 bp)</text>
+<rect x="530" y="471" width="225.01877686476027" height="12" fill="#007973"/>
+<text x="775" y="483" font-family="Arial,sans-serif" font-size="16" fill="#102943">+54,005</text>
+<text x="35" y="540" font-family="Arial,sans-serif" font-size="21" fill="#102943">03    Overlap with the worst CAC 40 days</text>
+<text x="35" y="570" font-family="Arial,sans-serif" font-size="15" fill="#102943">Overlap of bottom 26 daily returns in each index with the CAC 40 bottom 26, 2022–23</text>
+<text x="35" y="608" font-family="Arial,sans-serif" font-size="16" fill="#102943">CAC 40</text>
+<rect x="230" y="596" width="520" height="12" fill="#007973"/>
+<text x="775" y="608" font-family="Arial,sans-serif" font-size="16" fill="#102943">26/26</text>
+<text x="35" y="641" font-family="Arial,sans-serif" font-size="16" fill="#102943">CAC Mid &amp; Small</text>
+<rect x="230" y="629" width="360" height="12" fill="#007973"/>
+<text x="775" y="641" font-family="Arial,sans-serif" font-size="16" fill="#102943">18/26</text>
+<text x="35" y="674" font-family="Arial,sans-serif" font-size="16" fill="#102943">Euronext 100</text>
+<rect x="230" y="662" width="460" height="12" fill="#007973"/>
+<text x="775" y="674" font-family="Arial,sans-serif" font-size="16" fill="#102943">23/26</text>
+<text x="35" y="707" font-family="Arial,sans-serif" font-size="16" fill="#102943">Next 150 Index</text>
+<rect x="230" y="695" width="320" height="12" fill="#007973"/>
+<text x="775" y="707" font-family="Arial,sans-serif" font-size="16" fill="#102943">16/26</text>
+<text x="35" y="740" font-family="Arial,sans-serif" font-size="16" fill="#102943">SBF 120</text>
+<rect x="230" y="728" width="500" height="12" fill="#007973"/>
+<text x="775" y="740" font-family="Arial,sans-serif" font-size="16" fill="#102943">25/26</text>
+</svg>
