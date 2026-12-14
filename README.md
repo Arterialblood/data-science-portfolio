@@ -3,6 +3,9 @@
 Code and results behind the projects on my CV. I am a student in the CentraleSupélec × ESSEC MSc in Data Science & Business Analytics.
 Every folder has its own README with results and instructions to run it.
 
+## Market risk and derivatives
+[**Three Python studies**](market-risk) on barrier option Greeks, DV01 hedging and rolling equity VaR/ES. Includes model checks, scenario P&L and coverage tests.
+
 ## Deep learning
 **[`deep-learning-pytorch/`](deep-learning-pytorch)**: four PyTorch labs, from hand-written backpropagation to CNNs, ResNets, transfer learning and recurrent sequence models.
 - ResNet from scratch: 99.4% test accuracy with 7x fewer parameters than a plain ConvNet.
