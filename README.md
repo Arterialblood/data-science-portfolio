@@ -7,18 +7,18 @@ I study data science at CentraleSupélec and ESSEC. My projects explore how to f
 | Research question | Evidence |
 | --- | --- |
 | [Which models forecast tomorrow’s realized variance?](time-series-volatility-forecasting/) | Across 14 models and 50 assets, logHAR with market and jump features had the lowest average QLIKE for stocks and FX in the test starting in 2019. |
-| [Does a rough volatility model generalize to unseen maturities?](https://github.com/Arterialblood/Volatility-Factors/tree/main/rough-volatility/benchmark) | On one SPX snapshot, quadratic rough Heston lost its lead when the simulation grid was refined. |
+| [Does a rough volatility model generalize to unseen maturities?](https://github.com/Arterialblood/volatility-research/tree/main/rough-volatility/benchmark) | On one SPX snapshot, quadratic rough Heston lost its lead when the simulation grid was refined. |
 | [Can higher volatility hurt a call holder?](market-risk/) | With spot and strike at 100 and an upper barrier at 120, Vega changed from +0.0354 to −0.0527 per volatility point when monitoring changed from maturity only to continuous. |
 
 ## Volatility & forecasting
 
 - [GARCH, HAR and MEM](time-series-volatility-forecasting/) · Walk-forward tuning, QLIKE, Diebold–Mariano tests and the Model Confidence Set.
-- [Rough volatility](https://github.com/Arterialblood/Volatility-Factors/tree/main/rough-volatility) · Separate experiments on realized variance, simulated smile dynamics and SPX option pricing.
-- [Equity volatility factors in R](https://github.com/Arterialblood/Volatility-Factors) · GARCH and idiosyncratic volatility in stock selection.
+- [Rough volatility](https://github.com/Arterialblood/volatility-research/tree/main/rough-volatility) · Separate experiments on realized variance, simulated smile dynamics and SPX option pricing.
+- [Equity volatility factors in R](https://github.com/Arterialblood/volatility-research) · GARCH and idiosyncratic volatility in stock selection.
 
 ## Systematic trading & alpha research
 
-- [Industry rotation](https://github.com/Arterialblood/Dual-Objective-Genetic-Programming-Industry-Rotation-Strategy) · Genetic programming searches for signals using both information coefficient and ranking quality (NDCG). The portfolio rebalances weekly.
+- [Industry rotation](https://github.com/Arterialblood/genetic-programming-industry-rotation) · Genetic programming searches for signals using both information coefficient and ranking quality (NDCG). The portfolio rebalances weekly.
 - [Bollinger bands and moving averages](https://github.com/Arterialblood/bollinger-band-strategy) · Rule-based entries and exits for an A-share backtest.
 - [WorldQuant BRAIN research workflow](https://github.com/Arterialblood/wq-alpha-research) · Tooling for expression design, simulation diagnostics and in-sample checks.
 
